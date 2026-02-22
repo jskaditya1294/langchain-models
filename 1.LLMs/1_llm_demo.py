@@ -1,3 +1,14 @@
+"""
+LLM Models :
+
+- no conversation memory
+    
+- no role awareness
+    
+- single-turn interaction
+
+"""
+
 from langchain_openai import OpenAI
 from dotenv import load_dotenv
 

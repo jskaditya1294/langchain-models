@@ -11,6 +11,6 @@ documents = [
     "Paris is the capital of France"
 ]
 
-result = embedding.embed_documents(documents)
+result = embedding.embed_documents(documents)  # in case of list of documents use .embed_documents instead of .embed_query
 
 print(str(result))
